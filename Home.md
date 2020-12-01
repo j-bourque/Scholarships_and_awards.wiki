@@ -11,7 +11,12 @@ Deadline in the fall.
 http://www.frqs.gouv.qc.ca/en/bourses-et-subventions/consulter-les-programmes-remplir-une-demande?program=1&group=0&submit=Search
 
 ## Other scholarships:
--QBIN (Quebec Bio-Imaging Network) : 
+1. CHU Sainte-Justine Foundation Scholarships:
+Scholarships for MSc ($17500), PhD ($20000) and Postdocs ($38000). These scholarships cannot be held concurrently with a scholarship from a granting agency (e.g. CIHR, FRQS). 
+**Application deadline: usually in Spring.
+https://research.chusj.org/en/Students/Scholarships/CHU-Sainte-Justine-Foundation-Scholarships
+
+2. QBIN (Quebec Bio-Imaging Network) : 
 QBIN is providing support scholarships for MSc ($5000), PhD ($7000) and Postdocs ($7000). These scholarships cannot be held concurrently with a scholarship from a granting agency (e.g. CIHR, FRQS). Student and their supervisor need to be members of QBIN. These scholarships are intended for applicants who have been enrolled in a master's or PhD research program for one year or less.
 *Application deadline: usually around X.
 

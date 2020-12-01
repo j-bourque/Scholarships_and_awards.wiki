@@ -1,0 +1,33 @@
+
+# Overview of available funding and award opportunities for trainees
+
+## Scholarships from granting agencies:
+1. Canadian Institutes of Health Research for MSc, PhD and postdoctoral training
+Deadline in the fall.
+https://www.researchnet-recherchenet.ca/rnr16/LoginServlet?language=E
+
+2. Fonds de recherche en sante du Quebec for MSc, PhD, and postdoctoral training. 
+Deadline in the fall. 
+http://www.frqs.gouv.qc.ca/en/bourses-et-subventions/consulter-les-programmes-remplir-une-demande?program=1&group=0&submit=Search
+
+## Other scholarships:
+-QBIN (Quebec Bio-Imaging Network) : 
+QBIN is providing support scholarships for MSc ($5000), PhD ($7000) and Postdocs ($7000). These scholarships cannot be held concurrently with a scholarship from a granting agency (e.g. CIHR, FRQS). Student and their supervisor need to be members of QBIN. These scholarships are intended for applicants who have been enrolled in a master's or PhD research program for one year or less.
+*Application deadline: usually around X.
+
+## Awards:
+-Maria and Georginia Daoussis Research Funds from the Department of Psychiatry, Université de Montreal
+$2000 research funds to a trainee or young investigator for work related to child and adolescent mental health
+https://psychiatrie.umontreal.ca/uncategorized/appel-a-candidatures-bourse-daoussis/
+
+-Releve Etoile Award from the FRQS
+$1000 for best recently published scientific paper by a trainee. Need to be first author or co-first author. 
+Usually 2 deadlines per year: September 1st and March 1st.
+http://www.frqs.gouv.qc.ca/en/la-recherche/la-recherche-financee-par-le-frqs/prix/releve-etoile-jacques-genest
+
+-ERA-NET NEURON: best neuroscience paper
+3000 EUR for an outstanding scientific publication. Applicants can be trainees. The competition is among various European countries, Israel and Canada.
+Deadline is usually in the fall.
+https://www.neuron-eranet.eu/en/948.php
+
+

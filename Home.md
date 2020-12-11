@@ -2,9 +2,7 @@
 # Overview of available funding and award opportunities for trainees
 
 ## Scholarships from granting agencies:
-1. **Canadian Institutes of Health Research** for MSc, PhD and postdoctoral training
-     -Deadline in the fall
-     -ResearchNet link [here](https://www.researchnet-recherchenet.ca/rnr16/LoginServlet?language=E)
+1. **Canadian Institutes of Health Research** for MSc, PhD and postdoctoral training. -Deadline in the fall. -ResearchNet link [here](https://www.researchnet-recherchenet.ca/rnr16/LoginServlet?language=E)
 
 2. **Fonds de recherche en sante du Quebec** for MSc, PhD, and postdoctoral training. 
 

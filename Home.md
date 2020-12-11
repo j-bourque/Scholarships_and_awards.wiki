@@ -7,13 +7,13 @@ Deadline in the fall.
 ResearchNet link [here](https://www.researchnet-recherchenet.ca/rnr16/LoginServlet?language=E)
 
 2. **Fonds de recherche du Quebec en sante** for MSc, PhD, and postdoctoral training.   
-Deadline in the fall. 
+Deadline in the fall.   
 FRQS link [here](http://www.frqs.gouv.qc.ca/en/bourses-et-subventions/consulter-les-programmes-remplir-une-demande?program=1&group=0&submit=Search)
 
 ## Other scholarships:
 1. **CHU Sainte-Justine Foundation Scholarships**   
 Scholarships for MSc ($17500), PhD ($20000) and Postdocs ($38000). These scholarships cannot be held concurrently with a scholarship from a granting agency (e.g. CIHR, FRQS).   
-Application deadline: usually in Spring.
+Application deadline: usually in Spring.   
 Find information [here](https://research.chusj.org/en/Students/Scholarships/CHU-Sainte-Justine-Foundation-Scholarships)
 
 2. **QBIN (Quebec Bio-Imaging Network)**   

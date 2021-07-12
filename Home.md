@@ -8,7 +8,7 @@ ResearchNet link [here](https://www.researchnet-recherchenet.ca/rnr16/LoginServl
 
 2. **Fonds de recherche du Quebec en sante** for MSc, PhD, and postdoctoral training.   
 Deadline in the fall.   
-FRQS link [here](http://www.frqs.gouv.qc.ca/en/bourses-et-subventions/consulter-les-programmes-remplir-une-demande?program=1&group=0&submit=Search)
+FRQS link [here](https://frq.gouv.qc.ca/programme/formation-postdoctorale-citoyens-canadiens-ou-residents-permanents-2022-2023-2/)
 
 ## Other scholarships:
 1. **CHU Sainte-Justine Foundation Scholarships**   
@@ -29,7 +29,7 @@ Find information [here](https://psychiatrie.umontreal.ca/uncategorized/appel-a-c
 -**Releve Etoile Award from the FRQS**   
 $1000 for best recently published scientific paper by a trainee. Need to be first author or co-first author.   
 Usually 2 deadlines per year: September 1st and March 1st.   
-Find information [here](http://www.frqs.gouv.qc.ca/en/la-recherche/la-recherche-financee-par-le-frqs/prix/releve-etoile-jacques-genest)
+Find information [here](https://frq.gouv.qc.ca/programme/releve-etoile-jacques-genest-2021-2022/)
 
 -**ERA-NET NEURON: best neuroscience paper**   
 3000 EUR for an outstanding scientific publication. Applicants can be trainees. The competition is among various European countries, Israel and Canada.   

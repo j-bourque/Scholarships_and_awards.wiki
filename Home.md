@@ -31,6 +31,11 @@ $1000 for best recently published scientific paper by a trainee. Need to be firs
 Usually 2 deadlines per year: September 1st and March 1st.   
 Find information [here](https://frq.gouv.qc.ca/programme/releve-etoile-jacques-genest-2021-2022/)
 
+-**Brain Star Award**
+$1500 for best  recently published scientific paper by a trainee. 
+1 deadline per year: January
+Find information [here](https://can-acn.org/brain-star-awards/#Eligibility)
+
 -**ERA-NET NEURON: best neuroscience paper**   
 3000 EUR for an outstanding scientific publication. Applicants can be trainees. The competition is among various European countries, Israel and Canada.   
 Deadline is usually in the fall.   
